@@ -1,0 +1,6 @@
+ArchenFrame Guardian Community Edition CE04.0
+Copyright 2026 Unified Lattice Solver Technologies, LLC
+Licensed under the Apache License, Version 2.0.
+
+Third-party notices (owner-reviewed):
+Acknowledgments: Lean 4 and Mathlib are independently maintained Apache 2.0 projects and are not bundled. Guardian references MITRE ATT&CK, NERC, NIST, CISA, DOE, FFIEC, OCC, EPA, FCC, OSHA and SEC materials. See app/evidence/CATALOGUE_REFERENCES.md and the regulatory registry for source references. Third-party materials and trademarks remain subject to their respective rights and terms. No endorsement is implied.

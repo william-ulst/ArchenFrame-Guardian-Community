@@ -1,5 +1,5 @@
 # ArchenFrame™ Guardian Community Edition — CE04.0
-**PRIVATE RELEASE PREPARATION — NOT YET LICENSED OR PUBLISHED**
+**Community Edition — see root LICENSE and NOTICE for licensing and attributions.**
 
 A domain-first, read-only synthetic critical-infrastructure diagnostic and resilience demonstration across power, banking, water/SCADA, telecommunications, industry/supply chain and their combined environment. The app provides 90 catalogue entries, 15 original diagnostic controls, regulatory-informed advisory previews, exact curvature/CCP evidence and the owner-reported Lean audit. Disturbance detection is not attack attribution. The demonstration does not monitor live equipment, deliver automatic email, control systems or determine regulatory compliance.
 

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>ArchenFrame Guardian — Community Edition Preview</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./regulatory-registry.js"></script>
+<script defer src="./regulatory-registry-data.js"></script>
+<script defer src="./commissioning-core.js"></script>
+<script defer src="./ccp-calibration.js"></script>
+<script defer src="./ccp-core.js"></script>
+<script defer src="./gcp10-calibration.js"></script>
+<script defer src="./gcp10-core.js"></script>
+<script defer src="./monitoring-core.js"></script>
+<script defer src="./recovery-core.js"></script>
+<script defer src="./recovery-ui.js"></script>
+<script defer src="./monitoring-ui.js"></script>
+<script defer src="./commissioning-ui.js"></script>
+<script defer src="./navigation.js"></script>
+</head><body><header class="topbar"><div class="brand"><div class="brand-mark" aria-hidden="true">AF</div><div><strong>ArchenFrame™ Guardian</strong><small>Critical Infrastructure Diagnostics &amp; Resilience</small></div></div><div class="head-right"><a class="local" href="../index.html">Back to industry home</a><span class="version">CE04 · Advanced</span></div></header>
+<div class="shell"><aside class="rail"><div class="rail-label">WORKBENCH</div><nav aria-label="Workspace">
+<button class="nav active" data-page="commission">Setup &amp; commissioning</button>
+<button class="nav" id="monitorNav" data-page="monitor">Continuous simulation</button>
+<button class="nav" id="recoveryNav" data-page="recovery">Recovery &amp; re-evaluation</button>
+</nav><div class="rail-foot"><strong>5+1 synthetic profiles</strong><span>28/28 Lean owner audit passed</span></div></aside>
+<main><div class="scope" role="note"><strong>Private release candidate</strong><span>Local synthetic simulation only. No operational validation, live telemetry, alert delivery, or external control. Public release pending browser acceptance and rights review.</span></div>
+<section id="commission" class="page">
+  <div class="page-heading"><div><h1>Setup &amp; commissioning</h1><p class="mission-tagline">Detect Disruption. Assess Propagation. Support Operational Continuity.</p><p>Map synthetic observations, inspect exact coupling certificates and individually approve each selected relationship before issuing a simulated commissioning receipt.</p></div><span id="commRevision" class="muted"></span></div>
+  <div class="panel comm-panel">
+   <div class="panel-head"><div><h2>1. Declare the synthetic scope</h2><p id="commSource"></p></div><span class="tag unknown" id="commProfileLabel"></span></div>
+   <div class="comm-control"><label for="commissionProfile">Environment</label><select id="commissionProfile"></select></div><p id="commObjective"></p>
+   <div class="comm-control"><label for="commissionScenario">Synthetic evidence scenario</label><select id="commissionScenario"></select><button id="commLoad" class="button secondary">Load scenario</button></div>
+   <p id="commScenarioDescription" class="fine"></p>
+   <p class="fine">The declared units, graph and linear transports are illustrative, not physical equipment calibration. No actual telemetry, credentials or operator identity are accepted.</p>
+  </div>
+  <div class="panel comm-panel">
+   <div class="panel-head"><h2>2. Review measurement mappings</h2><button id="commExclude" class="button secondary"></button></div>
+   <p id="commScopeDecision" class="fine"></p>
+   <p id="commMonitorPolicy" class="fine"></p><p id="commRecoveryPolicy" class="fine"></p>
+   <div id="commMeasurements"></div><div id="commGraph"></div><div id="commBounds" class="receipt-grid comm-bounds"></div>
+   <p class="fine">Normalized state x = (measurement − center) / scale. A uniform bound u is derived from declared uncertainties divided by positive scales. Curvature cannot identify a common-mode shift; independent operating-limit checks are required in future live deployments.</p>
+  </div>
+  <div class="panel comm-panel">
+   <h2>3. Certify and approve each coupling</h2><p>Exact rational arithmetic evaluates LB = AL and absolute row sums of A ≤ g (UCS29C). Changing scope or reloading evidence invalidates all approvals.</p>
+   <div id="commCertificates" class="comm-certificates"></div>
+  </div>
+  <div class="panel comm-panel">
+   <h2>4. Review regulatory references</h2>
+   <p id="commRegistryScope"></p>
+   <p class="fine">Applicability requires owner review. No legal reportability or compliance determination is made; no approved operating thresholds or regulatory filing deadlines are configured. Guardian does not submit reports.</p>
+   <p><a href="./data/regulatory-registry.json" download>Download versioned reference registry (JSON)</a></p>
+   <div id="commRegulatory" class="regulatory-list"></div>
+  </div>
+  <div class="panel comm-panel">
+   <h2>5. Confirm and commission</h2>
+   <label class="comm-approval"><input id="commGlobal" type="checkbox"> <span>I reviewed this synthetic graph, mappings, certificates, assumptions, illustrative monitoring and recovery policies, and regulatory reference limitations. I understand this is not operational authorization.</span></label>
+   <div id="commStatus" class="statusbar withheld" role="status"><div><strong id="commResult">Commissioning withheld</strong><small id="commResultDetail"></small></div></div>
+   <ul id="commBlockers" class="comm-blockers"></ul><p id="commissionMessage" class="message error" role="alert"></p>
+   <div class="comm-control"><button id="commRun" class="button primary" disabled>Issue synthetic commissioning receipt</button><button id="commExport" class="button secondary" disabled>Export commissioning JSON</button><button id="commMonitor" class="button secondary" disabled>Open continuous simulation</button></div>
+   <details><summary>Session approval and revision history</summary><ul id="commLedger" class="comm-ledger"></ul></details>
+   <p class="fine">No persistent signatures, trusted clock, physical isolation test or production commissioning. No live monitoring is enabled; the receipt is a session-local synthetic report for subsequent demonstration stages.</p>
+  </div>
+ </section>
+<section id="monitor" class="page hidden">
+  <div class="page-heading"><div><h1>Continuous simulation</h1><p class="mission-tagline">Detect Disruption. Assess Propagation. Support Operational Continuity.</p><p>Read successive built-in synthetic observations against the current approved commissioning receipt. No real telemetry, cyber attribution, control, or email delivery.</p></div></div>
+  <div class="panel comm-panel">
+   <div class="panel-head"><div><h2>Simulation controls</h2><p id="monitorGate"></p></div><span class="tag unknown">SIMULATED ONLY</span></div>
+   <p id="monitorStatus" class="monitor-result neutral"></p><p id="monitorStatusDetail" class="fine"></p>
+   <div class="comm-control"><label for="monitorScenario">Scripted observation scenario</label><select id="monitorScenario"></select></div>
+   <div class="comm-control"><button id="monitorStart" class="button primary" disabled>Start / resume</button><button id="monitorStep" class="button secondary" disabled>Evaluate one sample</button><button id="monitorPause" class="button secondary" disabled>Pause</button><button id="monitorNew" class="button secondary" disabled>New run (replace previous run)</button></div>
+   <p class="fine">Change the scenario while running to simulate a disturbance. A new run replaces the previous in-memory run; export its JSON first. Browser timing is approximate, and the simulation pauses when the document is hidden. No persistent ledger or trusted clock.</p>
+   <div class="receipt-grid comm-bounds"><div class="metric"><small>Readings in run</small><strong id="monitorCount">0 / 120</strong></div><div class="metric"><small>Simulated advisories</small><strong id="monitorAlertCount">0</strong></div></div>
+   <p id="monitorMessage" class="message error" role="alert"></p>
+  </div>
+  <div class="panel comm-panel">
+   <h2>Latest observation</h2><p id="monitorObservationStatus" role="status"></p><p id="monitorSampleDetail" class="fine"></p>
+   <div id="monitorMetrics" class="receipt-grid comm-bounds"></div><p id="monitorQuality" class="message error"></p>
+   <div id="monitorMeasurements"></div>
+  </div>
+  <div class="panel comm-panel">
+   <div class="panel-head"><div><h2>GCP10 consolidated diagnostics</h2><p>Recurrence-sensitive recovery-watch candidate and high-F1 vector-only comparison. Owner Lean audit passed; 48-reading synthetic epochs.</p></div></div>
+   <p id="monitorConsolidatedStatus" class="monitor-result neutral" role="status">No consolidated reading yet</p>
+   <p id="monitorConsolidatedDetail" class="fine"></p>
+   <div id="monitorConsolidatedMetrics" class="receipt-grid comm-bounds"></div>
+   <p class="fine">All exact UCS advisories and the independent recovery receipt remain unchanged. Neither statistical priority nor review authorizes operations or delivers an alert.</p>
+   <div class="panel-head"><div><h2>Temporal priority &amp; recovery review</h2><p>Experimental GCP03 · CCP-inspired synthetic diagnostic, separate from exact UCS evidence.</p></div><span class="tag unknown">SYNTHETIC</span></div>
+   <p id="monitorTemporalStatus" class="monitor-result neutral" role="status">No temporal reading yet</p>
+   <p id="monitorTemporalDetail" class="fine"></p><div id="monitorTemporalMetrics" class="receipt-grid comm-bounds"></div>
+   <p class="fine">Review retains the raw advisory; it is not safe-operation clearance or restoration. Exact alerts and the original three-reading re-evaluation gate are unchanged.</p>
+   <h3>Latest temporal event preview</h3><pre id="monitorTemporalPreview" class="monitor-email">No temporal event.</pre>
+   <p class="fine">Exact reference is the declared nominal center; the conditional curvature error bound is 2ud. A value within this bound does not establish safety or absence of an incident. The independent limit |x| ≤ 1 is illustrative, not a site setting or regulation.</p>
+  </div>
+  <div class="panel comm-panel">
+   <h2>Affected modeled relationships</h2><p>Compare weighted tensions with their measurement uncertainty. Links are undirected modeled differences, not confirmed causal paths or cascading operational impacts.</p>
+   <div id="monitorRelationships"></div>
+   <h3>Approved coupling transport</h3><div id="monitorCouplings"></div>
+  </div>
+  <div class="panel comm-panel">
+   <div class="panel-head"><div><h2>Regulatory-informed advisory email preview</h2><p id="monitorEmailStatus"></p></div><button id="monitorEmailExport" class="button secondary" disabled>Export email preview (.txt)</button></div>
+   <div class="comm-control"><label for="monitorAlertSelect">Recorded advisory</label><select id="monitorAlertSelect" disabled></select></div>
+   <pre id="monitorEmailPreview" class="monitor-email">No simulated advisory has been generated.</pre>
+   <p class="fine">No recipient is configured; no message is sent. The registry selects potential references by domain and observation tags only. Requirements, applicability, reporting clocks and legal decisions are for the responsible organization to verify.</p>
+  </div>
+  <div class="panel comm-panel">
+   <div class="panel-head"><div><h2>Observation and advisory history</h2><p>Latest 12 readings shown; export the full run including all observations and advisory previews.</p></div><button id="monitorExport" class="button secondary" disabled>Export run JSON</button></div>
+   <div id="monitorHistory"></div>
+   <details><summary>Recent run events</summary><ul id="monitorEvents" class="comm-ledger"></ul></details>
+  </div>
+  <div class="comm-control"><button id="monitorRecovery" class="button secondary" disabled>Review recovery &amp; re-evaluation</button></div>
+ </section>
+<section id="recovery" class="page hidden">
+  <div class="page-heading"><div><h1>Recovery &amp; re-evaluation</h1><p class="mission-tagline">Support Operational Continuity.</p><p>Review a recorded simulated advisory, conditionally assess the modeled observation envelopes, and examine fresh evidence after a disruption. No autonomous restoration or actual operational safety decision.</p></div></div>
+  <div class="panel comm-panel">
+   <div class="panel-head"><div><h2>Post-disruption assessment</h2><p id="recoveryGate"></p></div><span class="tag unknown">SIMULATED ONLY</span></div>
+   <div class="comm-control"><label for="recoveryAlert">Recorded simulated advisory</label><select id="recoveryAlert" disabled></select><button id="recoveryOpen" class="button primary" disabled>Open / replace assessment</button><button id="recoveryMonitor" class="button secondary">Return to monitoring</button></div>
+   <p id="recoveryState" role="status"></p><p id="recoveryScope" class="fine"></p><p id="recoveryReason" class="message error"></p>
+   <div class="receipt-grid comm-bounds" id="recoveryMetrics"></div>
+   <p id="recoveryCapability"></p>
+   <p class="fine">Counts bound how many required observation envelopes could be within the illustrative normalized limit under the declared uncertainty. They do not estimate actual service percentage, throughput, uptime or physical survivability. Missing data withholds the count.</p>
+   <div id="recoveryNodes"></div>
+   <details><summary>Conditional transported curvature upper bounds</summary><div id="recoveryTransport"></div></details>
+  </div>
+  <div class="panel comm-panel">
+   <h2>Advisory recovery conditions</h2><ul id="recoveryGuidance" class="comm-ledger"></ul>
+   <p class="fine">The following are scripted observation changes, not operational commands. Each fresh sample uses the same commissioned monitoring run and exact kernel. The illustrative recovery policy requires every absolute normalized interval within 1/4, no established relationship or curvature deviation, and three consecutive qualifying fresh readings after assessment opening.</p>
+   <div class="comm-control"><label for="recoveryScenario">Scripted recovery observation</label><select id="recoveryScenario" disabled></select><button id="recoverySample" class="button secondary" disabled>Evaluate fresh sample</button></div>
+   <ul id="recoveryConditions" class="comm-ledger"></ul>
+   <div id="recoveryHistory"></div>
+   <p class="fine">The latest 12 fresh observations are shown. A failed, uncertain or withheld evaluation resets the qualifying streak. A new sample after re-evaluation makes the previous receipt historical until reviewed again.</p>
+  </div>
+  <div class="panel comm-panel">
+   <h2>Re-evaluation and evidence</h2>
+   <label class="comm-approval"><input id="recoveryReview" type="checkbox" disabled> <span>I reviewed the current fresh synthetic observations, assumptions and regulatory reference limitations. I understand this does not authorize operational restoration.</span></label>
+   <div class="comm-control"><button id="recoveryIssue" class="button primary" disabled>Issue synthetic re-evaluation receipt</button><button id="recoveryExport" class="button secondary" disabled>Export assessment JSON</button></div>
+   <p id="recoveryReceipt" role="status"></p><p id="recoveryMessage" class="message error" role="alert"></p>
+   <h3>Regulatory-informed response and recovery evidence</h3><p id="recoveryRegScope" class="fine"></p><div id="recoveryRegulatory" class="regulatory-list"></div>
+   <p class="fine">Reference candidates are not a determination of applicable law, reportability, restoration, compliance or a filing deadline. No reporting or external action is performed.</p>
+  </div>
+ </section>
+</main></div></body></html>

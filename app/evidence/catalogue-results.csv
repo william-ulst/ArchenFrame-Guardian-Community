@@ -1,0 +1,181 @@
+profile,id,title,coverage,outcome,firstExact,firstFWatch,alertPreviews,referenceReadings,postReferenceReadings,requiredTelemetry,attackAttributed
+power,P01,Voltage telemetry falsification,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Independent trusted voltage and provenance measurements.,False
+power,P02,Frequency measurement manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,2,12,3,Independent frequency and time-quality evidence.,False
+power,P03,Unauthorized load-control changes,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,2,12,3,Authorized command audit and load-control history.,False
+power,P04,Power-flow inconsistencies,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Topology-aware power-flow and metering evidence.,False
+power,P05,Substation communications compromise,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,Substation network/communications logs and device identity.,False
+power,P06,Protective-system interference,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Protection relay status, configuration integrity and event logs.",False
+power,P07,Generation-control manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,"Generation controls, dispatch orders and command logs.",False
+power,P08,Distributed energy resource compromise,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,2,12,3,"DER inventory, inverter status and authenticated device logs.",False
+power,P09,Metering-data manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,2,12,3,Trusted redundant metering and signed provenance.,False
+power,P10,Grid timing and synchronization anomalies,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,Time-source integrity and authenticated timestamps.,False
+power,P11,Unexpected equipment availability changes,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,2,12,3,Equipment/availability events and independent confirmation.,False
+power,P12,Cascading grid disruption,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,4,12,4,"Validated grid topology, physical dynamic model and event timing.",False
+power,U01,Phishing and social engineering,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Mail security, user reports and identity-event logs.",False
+power,U02,Credential theft and account compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Authentication, identity and access logs.",False
+power,U03,Insider threats and privileged-access abuse,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Privileged-access, command and change-audit logs.",False
+power,U04,Software exploitation and unauthorized access,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Endpoint, network and application security logs.",False
+power,U05,Third-party and software supply-chain compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Software provenance, inventory and trusted vendor incident evidence.",False
+power,U06,Malware infection,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Endpoint security and malware investigation evidence.,False
+power,U07,Ransomware and cyber extortion,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Endpoint security, affected service status and incident records.",False
+power,U08,Destructive malware and data destruction,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Endpoint, backup and data-integrity security records.",False
+power,U09,Denial-of-service and distributed denial-of-service,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Service availability, traffic and security logs.",False
+power,U10,Communications interception and impersonation,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Trusted communications security and identity evidence.,False
+power,U11,False-data injection and telemetry manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Independent source and measurement integrity.,False
+power,U12,"Data replay, stale observations and timing manipulation",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Trusted time, transaction/sample identity and provenance.",False
+power,U13,Unauthorized configuration and control changes,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,"Command authorization, configuration integrity and independent state.",False
+power,U14,"Monitoring, alarm and security-system interference",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,Independent monitoring/alarm health and security logs.,False
+power,U15,"Unauthorized network activity, lateral movement and persistence",TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Network/endpoint security and identity events.,False
+power,U16,Espionage and data exfiltration,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Authorized network security and data-loss prevention evidence.,False
+power,U17,Database and record-integrity compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Independent records, audit logs and reconciliation data.",False
+power,U18,Backup and recovery-system compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Backup integrity checks, recovery tests and security logs.",False
+banking,B01,Transaction-data manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Trusted transaction integrity and reconciliation records.,False
+banking,B02,Unauthorized payment activity,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Transaction-level authorization and payment fraud evidence.,False
+banking,B03,Settlement-record inconsistencies,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Reconciled ledger and settlement records.,False
+banking,B04,ATM system compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"ATM security, authorization and device event logs.",False
+banking,B05,Card authorization manipulation,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Card authorization event feed and fraud controls.,False
+banking,B06,Account-balance integrity violations,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Account ledger, independent reconciliation and authorization records.",False
+banking,B07,Online banking availability disruption,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Availability monitoring and service incident records.,False
+banking,B08,Payment-processing congestion,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Payment queue depth and service capacity metrics.,False
+banking,B09,Financial messaging compromise,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Authenticated financial messages, message integrity and event history.",False
+banking,B10,Duplicate or replayed transactions,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,Unique transaction identifiers and deduplication records.,False
+banking,B11,Reconciliation-system compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Independent reconciliation results and software audit.,False
+banking,B12,Coordinated fraudulent transaction anomalies,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,2,12,4,Transaction-level fraud and customer authorization evidence.,False
+banking,U01,Phishing and social engineering,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Mail security, user reports and identity-event logs.",False
+banking,U02,Credential theft and account compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Authentication, identity and access logs.",False
+banking,U03,Insider threats and privileged-access abuse,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Privileged-access, command and change-audit logs.",False
+banking,U04,Software exploitation and unauthorized access,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Endpoint, network and application security logs.",False
+banking,U05,Third-party and software supply-chain compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Software provenance, inventory and trusted vendor incident evidence.",False
+banking,U06,Malware infection,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Endpoint security and malware investigation evidence.,False
+banking,U07,Ransomware and cyber extortion,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Endpoint security, affected service status and incident records.",False
+banking,U08,Destructive malware and data destruction,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Endpoint, backup and data-integrity security records.",False
+banking,U09,Denial-of-service and distributed denial-of-service,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Service availability, traffic and security logs.",False
+banking,U10,Communications interception and impersonation,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Trusted communications security and identity evidence.,False
+banking,U11,False-data injection and telemetry manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Independent source and measurement integrity.,False
+banking,U12,"Data replay, stale observations and timing manipulation",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Trusted time, transaction/sample identity and provenance.",False
+banking,U13,Unauthorized configuration and control changes,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,"Command authorization, configuration integrity and independent state.",False
+banking,U14,"Monitoring, alarm and security-system interference",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,Independent monitoring/alarm health and security logs.,False
+banking,U15,"Unauthorized network activity, lateral movement and persistence",TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Network/endpoint security and identity events.,False
+banking,U16,Espionage and data exfiltration,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Authorized network security and data-loss prevention evidence.,False
+banking,U17,Database and record-integrity compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Independent records, audit logs and reconciliation data.",False
+banking,U18,Backup and recovery-system compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Backup integrity checks, recovery tests and security logs.",False
+water,W01,Pressure measurement falsification,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Independent pressure measurement and authenticated provenance.,False
+water,W02,Flow measurement manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Trusted redundant flow measurement and provenance.,False
+water,W03,Reservoir-level telemetry compromise,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,2,12,3,Independent level measurement and source integrity.,False
+water,W04,Unauthorized pump-control changes,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Authorized pump-state history and command audit.,False
+water,W05,Valve-status inconsistencies,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Valve position/feedback and independent flow/pressure evidence.,False
+water,W06,Treatment-process manipulation,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Treatment stage status and approved process instrumentation.,False
+water,W07,Chemical-dosing measurement anomalies,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Authorized dosing measurement and independent quality observations.,False
+water,W08,Water-quality sensor compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Independent water-quality sensors, source validation and calibration.",False
+water,W09,Loss of SCADA communications,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,SCADA communications and connection-health records.,False
+water,W10,Alarm-system interference,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Independent alarm status, alarm audit and integrity logs.",False
+water,W11,Unexpected equipment-state changes,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Equipment-state feedback and maintenance logs.,False
+water,W12,Distribution-network disruption,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,4,12,4,"Site topology, independent measurements and service status.",False
+water,U01,Phishing and social engineering,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Mail security, user reports and identity-event logs.",False
+water,U02,Credential theft and account compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Authentication, identity and access logs.",False
+water,U03,Insider threats and privileged-access abuse,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Privileged-access, command and change-audit logs.",False
+water,U04,Software exploitation and unauthorized access,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Endpoint, network and application security logs.",False
+water,U05,Third-party and software supply-chain compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Software provenance, inventory and trusted vendor incident evidence.",False
+water,U06,Malware infection,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Endpoint security and malware investigation evidence.,False
+water,U07,Ransomware and cyber extortion,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Endpoint security, affected service status and incident records.",False
+water,U08,Destructive malware and data destruction,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Endpoint, backup and data-integrity security records.",False
+water,U09,Denial-of-service and distributed denial-of-service,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Service availability, traffic and security logs.",False
+water,U10,Communications interception and impersonation,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Trusted communications security and identity evidence.,False
+water,U11,False-data injection and telemetry manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Independent source and measurement integrity.,False
+water,U12,"Data replay, stale observations and timing manipulation",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Trusted time, transaction/sample identity and provenance.",False
+water,U13,Unauthorized configuration and control changes,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,"Command authorization, configuration integrity and independent state.",False
+water,U14,"Monitoring, alarm and security-system interference",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,Independent monitoring/alarm health and security logs.,False
+water,U15,"Unauthorized network activity, lateral movement and persistence",TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Network/endpoint security and identity events.,False
+water,U16,Espionage and data exfiltration,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Authorized network security and data-loss prevention evidence.,False
+water,U17,Database and record-integrity compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Independent records, audit logs and reconciliation data.",False
+water,U18,Backup and recovery-system compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Backup integrity checks, recovery tests and security logs.",False
+telecom,T01,Network traffic flooding,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Traffic counters and independent network/security evidence.,False
+telecom,T02,Routing-integrity compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Authenticated routing observations and routing integrity monitoring.,False
+telecom,T03,Signaling-system disruption,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Signaling health, protocol and connection event telemetry.",False
+telecom,T04,Unusual packet-loss patterns,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Packet delivery/loss metrics and traffic alignment.,False
+telecom,T05,Latency manipulation or abnormal delay,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,2,12,3,Independent timing and latency telemetry.,False
+telecom,T06,Network management compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Authenticated management configuration and access logs.,False
+telecom,T07,Cellular service availability disruption,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Service availability and cellular access network measurements.,False
+telecom,T08,Domain-name service compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Resolver telemetry and authenticated DNS monitoring.,False
+telecom,T09,Timing and synchronization faults,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,Trusted timing and source-quality monitoring.,False
+telecom,T10,Subscriber authentication compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Subscriber authentication and identity-security logs.,False
+telecom,T11,Unauthorized communications interception,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Authorized security monitoring and confidentiality incident evidence.,False
+telecom,T12,Network virtualization and service-platform compromise,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,"Platform integrity, orchestration logs and service health.",False
+telecom,U01,Phishing and social engineering,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Mail security, user reports and identity-event logs.",False
+telecom,U02,Credential theft and account compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Authentication, identity and access logs.",False
+telecom,U03,Insider threats and privileged-access abuse,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Privileged-access, command and change-audit logs.",False
+telecom,U04,Software exploitation and unauthorized access,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Endpoint, network and application security logs.",False
+telecom,U05,Third-party and software supply-chain compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Software provenance, inventory and trusted vendor incident evidence.",False
+telecom,U06,Malware infection,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Endpoint security and malware investigation evidence.,False
+telecom,U07,Ransomware and cyber extortion,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Endpoint security, affected service status and incident records.",False
+telecom,U08,Destructive malware and data destruction,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Endpoint, backup and data-integrity security records.",False
+telecom,U09,Denial-of-service and distributed denial-of-service,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Service availability, traffic and security logs.",False
+telecom,U10,Communications interception and impersonation,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Trusted communications security and identity evidence.,False
+telecom,U11,False-data injection and telemetry manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Independent source and measurement integrity.,False
+telecom,U12,"Data replay, stale observations and timing manipulation",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Trusted time, transaction/sample identity and provenance.",False
+telecom,U13,Unauthorized configuration and control changes,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,"Command authorization, configuration integrity and independent state.",False
+telecom,U14,"Monitoring, alarm and security-system interference",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,Independent monitoring/alarm health and security logs.,False
+telecom,U15,"Unauthorized network activity, lateral movement and persistence",TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Network/endpoint security and identity events.,False
+telecom,U16,Espionage and data exfiltration,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Authorized network security and data-loss prevention evidence.,False
+telecom,U17,Database and record-integrity compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Independent records, audit logs and reconciliation data.",False
+telecom,U18,Backup and recovery-system compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Backup integrity checks, recovery tests and security logs.",False
+industry,I01,Production-control compromise,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Production-control audit and trusted process-state measurements.,False
+industry,I02,Unauthorized robotic-system changes,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Robot-controller events, authorized commands and safety status.",False
+industry,I03,Equipment sensor falsification,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Independent sensor evidence and integrity logs.,False
+industry,I04,Process-parameter manipulation,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Authorized process settings and independent instrumentation.,False
+industry,I05,Unexpected production-line interruptions,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,"Production-line state, service health and downtime records.",False
+industry,I06,Quality-control data manipulation,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Independent inspections, product-quality and integrity records.",False
+industry,I07,Inventory-record corruption,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Inventory reconciliation and independent asset records.,False
+industry,I08,Procurement-system compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Purchase-order and identity/security audit logs.,False
+industry,I09,Warehouse-management disruption,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Warehouse system availability and inventory events.,False
+industry,I10,Shipment and logistics data manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Independent shipment records and authenticated dispatch events.,False
+industry,I11,Industrial maintenance-system compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Maintenance authorization and asset integrity logs.,False
+industry,I12,Supplier software and device compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Software provenance, component inventory and security monitoring.",False
+industry,U01,Phishing and social engineering,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Mail security, user reports and identity-event logs.",False
+industry,U02,Credential theft and account compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Authentication, identity and access logs.",False
+industry,U03,Insider threats and privileged-access abuse,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Privileged-access, command and change-audit logs.",False
+industry,U04,Software exploitation and unauthorized access,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Endpoint, network and application security logs.",False
+industry,U05,Third-party and software supply-chain compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Software provenance, inventory and trusted vendor incident evidence.",False
+industry,U06,Malware infection,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Endpoint security and malware investigation evidence.,False
+industry,U07,Ransomware and cyber extortion,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Endpoint security, affected service status and incident records.",False
+industry,U08,Destructive malware and data destruction,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Endpoint, backup and data-integrity security records.",False
+industry,U09,Denial-of-service and distributed denial-of-service,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Service availability, traffic and security logs.",False
+industry,U10,Communications interception and impersonation,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Trusted communications security and identity evidence.,False
+industry,U11,False-data injection and telemetry manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Independent source and measurement integrity.,False
+industry,U12,"Data replay, stale observations and timing manipulation",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Trusted time, transaction/sample identity and provenance.",False
+industry,U13,Unauthorized configuration and control changes,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,"Command authorization, configuration integrity and independent state.",False
+industry,U14,"Monitoring, alarm and security-system interference",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,Independent monitoring/alarm health and security logs.,False
+industry,U15,"Unauthorized network activity, lateral movement and persistence",TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Network/endpoint security and identity events.,False
+industry,U16,Espionage and data exfiltration,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Authorized network security and data-loss prevention evidence.,False
+industry,U17,Database and record-integrity compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Independent records, audit logs and reconciliation data.",False
+industry,U18,Backup and recovery-system compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Backup integrity checks, recovery tests and security logs.",False
+integrated,X01,Electricity-delivery disruption affecting multiple sectors,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Validated cross-sector dependency and service-state evidence.,False
+integrated,X02,Widespread communications disruption,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Independently verified telecommunications status and dependency mapping.,False
+integrated,X03,Water-service interruption affecting industrial operations,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Water service availability and validated industrial dependency.,False
+integrated,X04,Financial-service interruption affecting industrial continuity,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Authenticated payment availability and validated commercial dependency.,False
+integrated,X05,Industrial supply interruptions affecting maintenance,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,"Supplier status, maintenance needs and validated dependency mapping.",False
+integrated,X06,Shared software-provider compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Software provenance, provider incident information and security-event feeds.",False
+integrated,X07,Shared cloud or data-service disruption,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Shared service health and dependency records.,False
+integrated,X08,Shared identity or authentication service compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Shared identity provider events and security investigations.,False
+integrated,X09,Cross-sector telemetry integrity violations,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,1,12,3,Independent telemetry sources and authenticated provenance.,False
+integrated,X10,Shared timing and synchronization anomalies,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,Trusted clock integrity and authenticated timestamp quality.,False
+integrated,X11,Simultaneous multi-sector disturbances,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,,13,1,12,4,Independent sector evidence and validated common-cause dependencies.,False
+integrated,X12,Interdependent disruption and repeated failures,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,7,Confirmed recovery state and independent incident records.,False
+integrated,U01,Phishing and social engineering,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Mail security, user reports and identity-event logs.",False
+integrated,U02,Credential theft and account compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Authentication, identity and access logs.",False
+integrated,U03,Insider threats and privileged-access abuse,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Privileged-access, command and change-audit logs.",False
+integrated,U04,Software exploitation and unauthorized access,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Endpoint, network and application security logs.",False
+integrated,U05,Third-party and software supply-chain compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Software provenance, inventory and trusted vendor incident evidence.",False
+integrated,U06,Malware infection,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Endpoint security and malware investigation evidence.,False
+integrated,U07,Ransomware and cyber extortion,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Endpoint security, affected service status and incident records.",False
+integrated,U08,Destructive malware and data destruction,QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Endpoint, backup and data-integrity security records.",False
+integrated,U09,Denial-of-service and distributed denial-of-service,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,14,14,1,12,3,"Service availability, traffic and security logs.",False
+integrated,U10,Communications interception and impersonation,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Trusted communications security and identity evidence.,False
+integrated,U11,False-data injection and telemetry manipulation,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,Independent source and measurement integrity.,False
+integrated,U12,"Data replay, stale observations and timing manipulation",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,"Trusted time, transaction/sample identity and provenance.",False
+integrated,U13,Unauthorized configuration and control changes,EFFECT_PROXY,OBSERVABLE_SYMPTOM_FLAGGED,13,13,3,12,3,"Command authorization, configuration integrity and independent state.",False
+integrated,U14,"Monitoring, alarm and security-system interference",QUALITY_GATE,INVALID_EVIDENCE_WITHHELD,13,,1,12,2,Independent monitoring/alarm health and security logs.,False
+integrated,U15,"Unauthorized network activity, lateral movement and persistence",TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Network/endpoint security and identity events.,False
+integrated,U16,Espionage and data exfiltration,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,Authorized network security and data-loss prevention evidence.,False
+integrated,U17,Database and record-integrity compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Independent records, audit logs and reconciliation data.",False
+integrated,U18,Backup and recovery-system compromise,TELEMETRY_GAP,NOT_ASSESSED_REQUIRED_TELEMETRY_ABSENT,,,0,12,3,"Backup integrity checks, recovery tests and security logs.",False

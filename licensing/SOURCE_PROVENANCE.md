@@ -1,0 +1,7 @@
+# Source and licensing review — private preparation package
+
+CE04 is the owner-directed Guardian Community Edition synthetic evaluation code. The existing controlled evaluation repository, terms, account/authentication system, D1 configuration, Cloudflare Worker API, proprietary archive, and private settings are NOT part of this package. The source is not yet relicensed by this preparation step.
+
+Before an Apache 2.0 release, the owner must confirm the exact copyright holder and authority to license all included material, review the previous controlled-derived code and original contributions, review all third-party obligations, and confirm whether additional attribution/NOTICE text is needed. References to regulatory materials are candidate references and are not legal advice or assertions of current applicability; review their provenance and wording. The Lean sources reference existing AoHLean/Mathlib; those dependencies are not bundled. The owner-reported Lean audit is supplied as evidence, not a fresh independently executed compile. No third-party runtime package dependencies are required by the static browser application. GitHub Actions and Wrangler are separate development tooling.
+
+The Apache 2.0 text in this directory is an unissued reference template, copied exactly from the environment's Apache 2.0 common license file. The final build command only creates LICENSE and NOTICE after explicit owner approval of the exact reviewed deployable assets and source rights. This is a workflow safeguard, not a legal determination or signature.

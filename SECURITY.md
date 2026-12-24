@@ -1,0 +1,7 @@
+# Security and scope
+
+Guardian Community Edition CE04 is a synthetic diagnostics and resilience evaluation. It is not an operational safety controller, intrusion attribution system, or regulatory compliance determination. The static demonstration has no live data connectors, server-side code, telemetry upload endpoint, email service, credentials or automatic control. The recipient input opens a locally composed mail draft only on explicit user action. Synthetic state and recipient input are session-local. Never enter confidential infrastructure telemetry or credentials.
+
+Report vulnerabilities to the repository owner through an appropriate private channel; enable GitHub private vulnerability reporting when the public repository is created. Do not post sensitive deployment information, actual infrastructure identifiers or credentials in issues. Deploy this static candidate separately from any controlled evaluation or industrial installation.
+
+Application asset responses are designed to use a restrictive Content-Security-Policy, anti-framing, no referrer, nosniff and disabled unused browser permissions. Disable Cloudflare automatic script injection (including analytics/optimization features) for this project if it conflicts with the policy. Do not introduce remote scripts or a public email relay. Actual Cloudflare headers/routing and browser/mail-client behavior must be verified after owner-authorized deployment.

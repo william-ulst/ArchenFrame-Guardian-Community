@@ -1,0 +1,16 @@
+{
+  "commissioning-core.js": "2638381425ac142a3b6d8613647290c54390e59fd11ad8470b37aa234ff3edbf",
+  "ccp-core.js": "c359e8ed910969f519f5e820af86e49c4cd64a65dc0315b1132415ec7cdf9417",
+  "ccp-calibration.js": "a1abc076cada3d65894fe317c4a6d9179fa06de36baa4b3f43bbdadb0aefef3e",
+  "gcp10-core.js": "d0c41fbfc7f2a98708905a629a2a3ce8736aace690776525deb85d9e6e8c922b",
+  "gcp10-calibration.js": "1047b3b6e2790bee9488457cb0339573b5abf21b68539a966b025492a3c260e4",
+  "recovery-core.js": "9ba72813d914d74dc5f6ec19598a9c7bc81eb1bf68e7d7f422f013cd808425bf",
+  "regulatory-registry.js": "2afe65b0279a93afa37066d5ce008cf20935c09dec71fa96e7e054e9dbeef296",
+  "regulatory-registry-data.js": "3b4225b71b705a5d52fa36bf9d0252c34418ff1f92694f6705e19254229f413b",
+  "proofs/AoHLean/CSP/GCP10A.lean": "78d5ecb55a94fd00deaa8485152b3d4a11ba20afcb0ef82e5195874172432337",
+  "proofs/AoHLean/CSP/GCP10B.lean": "6fa2ec3204c8de43e696407cda434fa37a98af85571040ede36e7c7b53af50ed",
+  "proofs/AoHLean/CSP/GCP10C.lean": "7767c327ea998a340e1bd56cac321dbfaeb5c931065a0ffe3849a941f01ba83b",
+  "proofs/AoHLean/CSP/GCP10D.lean": "a8093e61d86b9b89f92a9e1445168434dc553fa2c029b154ed2c64eb57251e4a",
+  "proofs/AoHLean/CSP/GCP10REG.lean": "0f77678d3238407988f09bd17cc3dc87511e60b7f14a393f1d54cd7d0b6f9c9f",
+  "proofs/Audit.lean": "66a98bf7d0209ac56fcb65a9f9cad816dad174ed6edf6553567505b57407994b"
+}
